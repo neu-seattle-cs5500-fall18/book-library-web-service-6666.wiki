@@ -1,7 +1,3 @@
-
-# ez-Read Online Library
-a new online library application 
-
 ## Press Release
 
 December 20th, 2018 – team 6666 lunches a new online library application -- ez-Read Online Library! Imagine, no more getting stuck in a traffic jam while driving to your local library, no more entanglement on the library retrieval system, no more spending tons of time waiting in the line, hoping that check out process could get faster. With the help of the new online library, you can just borrow and return books in a few seconds. Not to mention, tons of new book will be added in our inventory every week!
