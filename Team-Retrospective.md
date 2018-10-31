@@ -46,6 +46,20 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 1 or more thing you will improve this sprint
 * Since now we have an updated API, and finally have some clue, we hope we can work towards this direction and improve the communications and knowledge share among all members.
 
+## Spring 4
+**Date 10/16/2018**
+
+Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
+
+2 things that went well this sprint 
+* With help and knowledge share from member Tao, team was able to design our final APIs quickly and smoothly.
+* Communication was great among members, we were able to share our ideas and seek help from other members when we stuck or face difficulties.
+
+1 thing that did not go well this sprint
+* We had an misunderstanding for POT/POST concepts. Next time we will make sure to understand the knowledge correctly.
+
+1 or more thing you will improve this sprint
+* Since this time we have miss a knowledge point next time we will try our best to make sure it is as accurate as possible.
 
 
 
