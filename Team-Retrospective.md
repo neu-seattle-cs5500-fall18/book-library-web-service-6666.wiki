@@ -44,7 +44,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 * We need to communicate more with team members to catch up the process.
 
 1 or more thing you will improve this sprint
-* Since now we have an updated API, and finally have some clue, we hope we can work towards this direction and improve the communications and knowledge share among all members.
+* Since now we have an updated API, we hope we can work towards this direction and improve the communications and knowledge share among all members.
 
 ## Sprint 4
 **Date 10/15/2018 - 10/22/2018**
@@ -53,7 +53,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
 2 things that went well this sprint 
 * With help and knowledge share from member Tao, team was able to design our final APIs quickly and smoothly.
-* Communication was great among members, we were able to share our ideas and seek help from other members when we stuck or face difficulties.
+* Communication was great among members, we were able to share our ideas and seek help from other members when we got stuck or faced any difficulties.
 
 2 thing that did not go well this sprint
 * We had an misunderstanding for PUT/POST concepts. Next time we will make sure to understand the knowledge correctly.
