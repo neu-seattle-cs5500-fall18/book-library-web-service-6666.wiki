@@ -56,7 +56,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 * Communication was great among members, we were able to share our ideas and seek help from other members when we stuck or face difficulties.
 
 2 thing that did not go well this sprint
-* We had an misunderstanding for POT/POST concepts. Next time we will make sure to understand the knowledge correctly.
+* We had an misunderstanding for PUT/POST concepts. Next time we will make sure to understand the knowledge correctly.
 * We finished our current sprint one time but our whole process was still slow. 
 
 1 or more thing you will improve this sprint
