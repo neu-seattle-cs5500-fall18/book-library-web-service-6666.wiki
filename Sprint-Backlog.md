@@ -1,6 +1,6 @@
 ## Sprint 1: 
-Initial Project PR/FAQ and OutLine
-Create a project repo and have initial wiki ready.
+* Initial Project PR/FAQ and OutLine
+* Create a project repo and have initial wiki ready.
 
 Finished(week1):
 * Draft FAQ/Press Release(Shi & Yiran)
