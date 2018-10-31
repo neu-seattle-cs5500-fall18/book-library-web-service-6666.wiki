@@ -28,7 +28,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 1 or more thing you will improve this sprint
 * Since majority of team members are from Align program, this new sprint we hope we can catch up more tech concepts.
 
-## Date 10/02/2018
+## Date 10/09/2018
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
