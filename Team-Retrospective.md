@@ -30,7 +30,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 1 or more thing you will improve this sprint
 * Since majority of team members are from Align program, this new sprint we hope we can catch up more tech concepts.
 
-## Spring 3
+## Sprint 3
 **Date 10/09/2018**
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
@@ -46,7 +46,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 1 or more thing you will improve this sprint
 * Since now we have an updated API, and finally have some clue, we hope we can work towards this direction and improve the communications and knowledge share among all members.
 
-## Spring 4
+## Sprint 4
 **Date 10/16/2018**
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
