@@ -33,3 +33,16 @@ Finished(week4)
 * Formal API design and knowledge share regarding Swagger. (Tao)
 * Define all APIs and document using Swagger toolset. (Shi, Yiran, Yingbin, Tao)
 * Review team design to ensure consistency and accuracy. (Tao)	
+
+
+## Sprint 5:
+* Learn about PostgreSQL and plan to implement data persistence.
+
+Finished(week5)
+* Build knowledge regarding PostgreSQL and persistence logic through individual assignment(Shi, Yiran, Yingbin, Tao).
+
+
+## Sprint 6:
+* Design PostgreSQL tables and implement data persistence.
+
+
