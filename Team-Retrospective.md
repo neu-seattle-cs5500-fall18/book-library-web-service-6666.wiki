@@ -59,7 +59,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 * We had an misunderstanding for POT/POST concepts. Next time we will make sure to understand the knowledge correctly.
 
 1 or more thing you will improve this sprint
-* Since this time we have miss a knowledge point next time we will try our best to make sure it is as accurate as possible.
+* Since this time we have miss a knowledge point next time we will try our best to make sure our understanding for concepts is as accurate as possible.
 
 
 
