@@ -15,7 +15,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 * Identify how to distribute and assign tasks to team members.
 
 ## Sprint 2
-** Date 10/02/2018
+**Date 10/02/2018**
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
@@ -31,7 +31,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 * Since majority of team members are from Align program, this new sprint we hope we can catch up more tech concepts.
 
 ## Spring 3
-** Date 10/09/2018
+**Date 10/09/2018**
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
