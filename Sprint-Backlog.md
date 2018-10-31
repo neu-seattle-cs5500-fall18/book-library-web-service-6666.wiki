@@ -5,8 +5,8 @@
 Finished(week1):
 * Draft FAQ/Press Release(Shi & Yiran)
 * Draft Project Outline(Tao & Yingbin)
-* Team Review PR/FAQ/Outline(All)
-* Create repo & have wiki ready(All)
+* Team Review PR/FAQ/Outline(Shi, Yiran, Yingbin, Tao)
+* Create repo & have wiki ready(Shi, Yiran, Yingbin, Tao)
 
 
 ## Sprint 2:
@@ -15,7 +15,21 @@ Finished(week1):
 Finished(week2):
 * Sprint planning and retrospective (Shi & Yiran)
 * Deploy simple web application to Heroku(Tao & Yingbin)
+
 	
 
 ## Sprint 3:
-Add routes and methods, and write sample test suite		
+Catch up basic Python/Flask knowledge, update API, add routes and methods.
+
+Finished(week3):
+* Sprint planning and retrospective. (Shi & Yiran)
+* Update Technical Design ducument.(Tao & Yingbin)
+
+## Sprint 4:
+* Produce a formal API design document for our service.
+* Develop a more formal RESTful API design using Swagger.
+
+Finished(week4)
+* Formal API design and knowledge share regarding Swagger. (Tao)
+* Define all APIs and document using Swagger toolset. (Shi, Yiran, Yingbin, Tao)
+* Review team design to ensure consistency and accuracy. (Tao)	
