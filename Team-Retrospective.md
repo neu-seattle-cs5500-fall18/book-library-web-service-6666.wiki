@@ -1,5 +1,5 @@
 ## Sprint 1
-**Date 09/26/2018**
+**Date 09/20/2018 - 09/28/2018**
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
@@ -15,7 +15,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 * Identify how to distribute and assign tasks to team members.
 
 ## Sprint 2
-**Date 10/02/2018**
+**Date 09/29/2018 - 10/07/2018**
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
@@ -31,7 +31,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 * Since majority of team members are from Align program, this new sprint we hope we can catch up more tech concepts.
 
 ## Sprint 3
-**Date 10/09/2018**
+**Date 10/08/2018 - 10/15/2018**
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
@@ -47,7 +47,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 * Since now we have an updated API, and finally have some clue, we hope we can work towards this direction and improve the communications and knowledge share among all members.
 
 ## Sprint 4
-**Date 10/16/2018**
+**Date 10/15/2018 - 10/22/2018**
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
@@ -55,11 +55,26 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 * With help and knowledge share from member Tao, team was able to design our final APIs quickly and smoothly.
 * Communication was great among members, we were able to share our ideas and seek help from other members when we stuck or face difficulties.
 
-1 thing that did not go well this sprint
+2 thing that did not go well this sprint
 * We had an misunderstanding for POT/POST concepts. Next time we will make sure to understand the knowledge correctly.
+* We finished our current sprint one time but our whole process was still slow. 
 
 1 or more thing you will improve this sprint
 * Since this time we have miss a knowledge point next time we will try our best to make sure our understanding for concepts is as accurate as possible.
 
+## Sprint 5
+**Date 10/23/2018 - 10/30/2018**
 
+Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
+
+2 things that went well this sprint 
+* Members were able to build a basic understanding of PostgreSQL and implement simple persistence logic.
+* Communication was great again among members.
+
+2 thing that did not go well this sprint
+* Due to the individual assignment, process was slow down again.
+* We need to have a better way to assign tasks. 
+
+1 or more thing you will improve this sprint
+* We will better assign tasks and do regular stand up to check process for each member.
 
