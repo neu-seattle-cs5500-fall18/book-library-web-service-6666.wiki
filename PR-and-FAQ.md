@@ -1,14 +1,18 @@
-## Press Release
+# Press Release
 
-December 20th, 2018 – team 6666 lunches a new online library application -- ez-Read Online Library! Imagine, no more getting stuck in a traffic jam while driving to your local library, no more entanglement on the library retrieval system, no more spending tons of time waiting in the line, hoping that check out process could get faster. With the help of the new online library, you can just borrow and return books in a few seconds. Not to mention, tons of new book will be added in our inventory every week!
+**December 20th, 2018 – team 6666 lunches a new online library application -- ez-Read Online Library!**
+
+Imagine, no more getting stuck in a traffic jam while driving to your local library, no more entanglement on the library retrieval system, no more spending tons of time waiting in the line, hoping that check out process could get faster. With the help of the new online library, you can just borrow and return books in a few seconds. Not to mention, tons of new book will be added in our inventory every week!
+
 "It saved me so much time! " said Mr. Guang, "The application made me get addicted to books!" 
 " The application made my learning process become easy. I feel I’m on a higher level of curiosity now! " said Mr. Curiosity. 
-Why  “ez”?
+
+**Why  “ez”?**
 Searching for books can be easily done in couple different ways, by providing a author name, a date range, a book subject or genre.
 Users may browse the library’s website, check out with a monthly subscribed members account, and download to PC, Mac®, and many mobile devices.
 Titles will automatically expire at the end of the lending period. There are no late fees!
  
-About 6666
+**About 6666**
 6666 is a leading full-service digital distributor of eBooks. We deliver secure management, and download fulfillment services for hundreds of publishers and thousands of libraries, schools, and retailers serving millions of end users. Founded in 2018, 6666 is based in Seattle, WA. 
  
 ## Frequently Asked Questions
