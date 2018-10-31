@@ -68,7 +68,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
 2 things that went well this sprint 
-* Members were able to build a basic understanding of PostgreSQL and implement simple persistence logic.
+* Members were able to build basic understanding of PostgreSQL and implement simple persistence logic.
 * Communication was great again among members.
 
 2 thing that did not go well this sprint
