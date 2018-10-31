@@ -1,19 +1,19 @@
-# Date 09/26/2018
+## Date 09/26/2018
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
 2 things that went well this sprint 
-1. 	PR/FAQ/Outline all finished within estimate time.
-2.	Successfully deployed our app on Heroku
+* PR/FAQ/Outline all finished within estimate time.
+* Successfully deployed our app on Heroku.
 
 2 things that did not go well this sprint
-1. 	Needed to assign more time for team members to catch up all basic knowledge for Python, Flask, etc.
-2. 	API Documentation could be improved
+* Needed to assign more time for team members to catch up all basic knowledge for Python, Flask, etc.
+* API Documentation could be improved
 
 1 or more thing you will improve this sprint
-1.	Identify how to distribute and assign tasks to team members.
+* Identify how to distribute and assign tasks to team members.
 
-# Date 10/02/2018
+## Date 10/02/2018
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
@@ -28,7 +28,7 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 1 or more thing you will improve this sprint
 1. 	Since majority of team members are from Align program, this new sprint we hope we can catch up more tech concepts.
 
-# Date 10/02/2018
+## Date 10/02/2018
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
