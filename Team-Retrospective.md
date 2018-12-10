@@ -78,3 +78,17 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 1 or more thing you will improve this sprint
 * We will better assign tasks and do regular stand up to check process for each member.
 
+## Sprint 6
+
+Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
+
+2 things that went well this sprint 
+* Members were able to build basic understanding of PostgreSQL and implement simple persistence logic.
+* Communication was great again among members.
+
+2 thing that did not go well this sprint
+* Due to the individual assignment, process was slow down again.
+* We need to have a better way to assign tasks. 
+
+1 or more thing you will improve this sprint
+* We will better assign tasks and do regular stand up to check process for each member.
