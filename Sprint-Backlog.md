@@ -8,7 +8,6 @@ Finished(week1):
 * Team Review PR/FAQ/Outline(Shi, Yiran, Yingbin, Tao)
 * Create repo & have wiki ready(Shi, Yiran, Yingbin, Tao)
 
-
 ## Sprint 2:
 * Build a skeleton web service and deploy it
 
@@ -17,13 +16,13 @@ Finished(week2):
 * Deploy simple web application to Heroku(Tao & Yingbin)
 
 	
-
 ## Sprint 3:
 Catch up basic Python/Flask knowledge, update API, add routes and methods.
 
 Finished(week3):
 * Sprint planning and retrospective. (Shi & Yiran)
 * Update Technical Design ducument.(Tao & Yingbin)
+
 
 ## Sprint 4:
 * Produce a formal API design document for our service.
@@ -44,5 +43,16 @@ Finished(week5)
 
 ## Sprint 6:
 * Design PostgreSQL tables and implement data persistence.
+* Implement all APIs for the project. 
+* Complete the documentations of corresponding APIs.
 
 
+## Sprint 7:
+* Finish remaining APIs and optimize finished APIs.
+* Test the book-library service. 
+
+
+## Sprint 8:
+* Test the web service.
+* Review documentations.
+* Prepare for final presentation.
