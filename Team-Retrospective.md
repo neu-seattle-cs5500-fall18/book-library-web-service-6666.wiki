@@ -82,13 +82,31 @@ Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
 Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
 
-2 things that went well this sprint 
-* Members were able to build basic understanding of PostgreSQL and implement simple persistence logic.
-* Communication was great again among members.
+Things that went well this sprint 
+* We were able to implement all the APIs and ensured they function properly.
 
-2 thing that did not go well this sprint
-* Due to the individual assignment, process was slow down again.
-* We need to have a better way to assign tasks. 
+Thing that did not go well this sprint
+* Documentations for APIs.
 
-1 or more thing you will improve this sprint
-* We will better assign tasks and do regular stand up to check process for each member.
+## Sprint 7
+
+Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
+
+Things that went well this sprint 
+* We each finished assigned tasks in time.
+
+Thing that did not go well this sprint
+* The tests covers only general operations and did not cover all possible user cases.
+
+Thing you will improve this sprint
+* We need to build more unit tests to make sure program is bug-free.
+
+## Sprint 8
+
+Team members present Shi Gong, Yiran Zhang, Tao Xu, Yingbin Liang
+
+Things that went well this sprint 
+* We each finished assigned tasks in time.
+
+Thing that did not go well this sprint
+* Had difficulty on UI design. 
